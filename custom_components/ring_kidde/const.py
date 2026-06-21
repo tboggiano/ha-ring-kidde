@@ -15,6 +15,7 @@ KIDDE_SMOKE_KINDS = [
     "sensor_bluejay_bsc",   # Smoke + CO combo (battery)
     "sensor_bluejay_bs",    # Smoke only (battery)
     "sensor_bluejay_bc",    # CO only (battery)
+    "sensor_bluejay_s",     # Smoke only (battery) (RGSDR-RW)
 ]
 
 KIDDE_CO_KINDS = [
